@@ -1,0 +1,61 @@
+:root{
+    --header-color: #008080;
+    --beg-color: #f5f5f5;
+    --padding: 20px;
+    --text-color: #fff;
+}
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    background-color: #f5f5f5;
+}
+
+header{
+    background-color: var(--header-color);
+    padding: var(--padding);
+    color: var(--text-color);
+}
+
+header h1{
+    font-size: 36px;
+}
+
+
+main{
+    min-height: 80vh;
+    padding: var(--padding);
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+mainform{
+    display: flex;
+    justify-content: center;
+}
+
+form input[type = "text"]{
+    flex-grow: 1;
+}
+form button[type = "submit"]{
+    background-color: var(--primary-color);
+    color: black;
+    margin-left: 10px;
+    cursor: pointer;
+}
+
+footer{
+    background-color: var(--primary-color);
+    color: black;
+    padding: var(--padding);
+    text-align : center;
+    font-size: 18px;
+    position: fixed;
+    width: 100%;
+}
